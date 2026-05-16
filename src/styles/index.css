@@ -1,0 +1,51 @@
+body{
+  background-color: aquamarine;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+.card{
+  background-color: white;
+  width: 95vw;
+  height : 87vh;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  flex-wrap: wrap;
+
+}
+.box{
+  height :300px;
+  width: 300px;
+  background-color: lightgray;
+  margin: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  border-radius: 10px;
+}
+.long-box{
+  height :300px;
+  width: 620px;
+  background-color: lightgray;
+  margin: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  border-radius: 10px;
+}
+.big-box{
+  height :300px;
+  width: 940px;
+  background-color: lightgray;
+  margin: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  border-radius: 10px;
+}
